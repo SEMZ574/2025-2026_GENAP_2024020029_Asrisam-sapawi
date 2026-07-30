@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeri — Universitas Handayani</title>
+<meta name="description" content="Galeri foto dan video kegiatan, fasilitas, dan suasana kampus Universitas Handayani.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  /* Placeholder photo tones — ganti dengan foto asli kampus saat konten tersedia */
+  .g1{ background: linear-gradient(135deg,#1B2A47,#3a4f7a); }
+  .g2{ background: linear-gradient(135deg,#7A2A2A,#a9503f); }
+  .g3{ background: linear-gradient(135deg,#B6862C,#8a6a24); }
+  .g4{ background: linear-gradient(135deg,#3a4f7a,#5C6273); }
+  .g5{ background: linear-gradient(135deg,#8a6a24,#B6862C); }
+  .g6{ background: linear-gradient(135deg,#5C6273,#1B2A47); }
+  .g7{ background: linear-gradient(135deg,#a9503f,#7A2A2A); }
+  .g8{ background: linear-gradient(135deg,#1B2A47,#7A2A2A); }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Lompat ke konten utama</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <div class="seal"><span>UH</span></div>
+      <div class="brand-text">
+        <span class="name">Universitas Handayani</span>
+        <span class="sub">Ilmu &middot; Karya &middot; Pengabdian</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false"><span></span></button>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="programs.html">Program Studi</a></li>
+        <li><a href="news.html">Berita &amp; Acara</a></li>
+        <li><a href="gallery.html">Galeri</a></li>
+        <li><a href="admission.html">Pendaftaran</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Beranda</a> / Galeri</p>
+      <h1>Galeri Kampus</h1>
+      <p style="color:rgba(255,255,255,.72); max-width:56ch; margin-top:10px">Momen kegiatan, fasilitas, dan suasana Universitas Handayani. Klik salah satu untuk melihat detail.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="kegiatan">Kegiatan</button>
+        <button class="filter-btn" data-filter="fasilitas">Fasilitas</button>
+        <button class="filter-btn" data-filter="video">Video</button>
+      </div>
+
+      <div class="gallery-grid">
+
+        <div class="gallery-item g1" data-category="kegiatan" data-title="Wisuda Periode I 2026" data-desc="Momen kelulusan 812 mahasiswa Universitas Handayani di Gedung Serbaguna.">
+          <span class="g-icon">&#128247;</span>
+          <span class="g-label">Wisuda Periode I</span>
+        </div>
+
+        <div class="gallery-item g2" data-category="fasilitas" data-title="Perpustakaan Pusat" data-desc="Ruang baca dan koleksi buku digital serta cetak untuk mendukung riset mahasiswa.">
+          <span class="g-icon">&#128247;</span>
+          <span class="g-label">Perpustakaan Pusat</span>
+        </div>
+
+        <div class="gallery-item g3" data-category="video" data-title="Profil Kampus" data-desc="Video pengenalan singkat suasana dan fasilitas Universitas Handayani.">
+          <span class="g-icon">&#9658;</span>
+          <span class="g-label">Video Profil Kampus</span>
+        </div>
+
+        <div class="gallery-item g4" data-category="fasilitas" data-title="Laboratorium Komputer" data-desc="Laboratorium dengan 40 unit komputer untuk praktikum pemrograman dan jaringan.">
+          <span class="g-icon">&#128247;</span>
+          <span class="g-label">Lab Komputer</span>
+        </div>
+
+        <div class="gallery-item g5" data-category="kegiatan" data-title="Pekan Ilmiah Mahasiswa" data-desc="Pameran poster riset dan kompetisi rancang aplikasi antar program studi.">
+          <span class="g-icon">&#128247;</span>
+          <span class="g-label">Pekan Ilmiah Mahasiswa</span>
+        </div>
+
+        <div class="gallery-item g6" data-category="fasilitas" data-title="Taman Kampus" data-desc="Ruang terbuka hijau tempat mahasiswa berdiskusi dan bersantai antar jam kuliah.">
+          <span class="g-icon">&#128247;</span>
+          <span class="g-label">Taman Kampus</span>
+        </div>
+
+        <div class="gallery-item g7" data-category="video" data-title="Testimoni Alumni" data-desc="Cerita alumni tentang pengalaman belajar dan berkarier setelah lulus.">
+          <span class="g-icon">&#9658;</span>
+          <span class="g-label">Testimoni Alumni</span>
+        </div>
+
+        <div class="gallery-item g8" data-category="kegiatan" data-title="Seminar Kewirausahaan Muda" data-desc="Diskusi bersama pelaku usaha rintisan dan mahasiswa Program Studi Manajemen.">
+          <span class="g-icon">&#128247;</span>
+          <span class="g-label">Seminar Kewirausahaan</span>
+        </div>
+
+      </div>
+
+      <p class="hint" style="margin-top:24px;color:var(--slate);font-size:.85rem">Catatan: gambar pada galeri ini adalah placeholder warna. Ganti dengan foto/video asli kegiatan kampus pada folder <code>images/</code> sebelum dipublikasikan.</p>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" aria-label="Tutup">&times;</button>
+  <div class="lightbox-box">
+    <div class="lightbox-media"></div>
+    <div class="lightbox-info">
+      <h3 class="lightbox-title"></h3>
+      <p class="lightbox-desc" style="margin:0"></p>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px">
+          <div class="seal" style="border-color:var(--gold-light)"><span style="color:var(--gold-light)">UH</span></div>
+          <div class="brand-text"><span class="name" style="color:#fff">Universitas Handayani</span></div>
+        </div>
+        <p style="color:rgba(255,255,255,.6); max-width:32ch">Jl. Pendidikan Raya No. 12, Tangerang, Banten 15111, Indonesia.</p>
+      </div>
+      <div>
+        <h4>Jelajah</h4>
+        <a href="about.html">Tentang Kampus</a>
+        <a href="programs.html">Program Studi</a>
+        <a href="news.html">Berita &amp; Acara</a>
+        <a href="gallery.html">Galeri</a>
+      </div>
+      <div>
+        <h4>Layanan</h4>
+        <a href="admission.html">Pendaftaran</a>
+        <a href="contact.html">Kontak</a>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <a href="mailto:info@handayani.ac.id">info@handayani.ac.id</a>
+        <a href="tel:+622112345678">(021) 1234 5678</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span class="current-year">2026</span> Universitas Handayani. Hak cipta dilindungi.</span>
+      <span>Proyek Akhir MK Pemrograman Web &middot; TA 2025/2026 Genap</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

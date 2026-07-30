@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendaftaran — Universitas Handayani</title>
+<meta name="description" content="Prosedur dan formulir pendaftaran mahasiswa baru Universitas Handayani.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Lompat ke konten utama</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <div class="seal"><span>UH</span></div>
+      <div class="brand-text">
+        <span class="name">Universitas Handayani</span>
+        <span class="sub">Ilmu &middot; Karya &middot; Pengabdian</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false"><span></span></button>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="programs.html">Program Studi</a></li>
+        <li><a href="news.html">Berita &amp; Acara</a></li>
+        <li><a href="gallery.html">Galeri</a></li>
+        <li><a href="admission.html">Pendaftaran</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Beranda</a> / Pendaftaran</p>
+      <h1>Pendaftaran Mahasiswa Baru</h1>
+      <p style="color:rgba(255,255,255,.72); max-width:56ch; margin-top:10px">Tahun Akademik 2026/2027 &middot; Gelombang 2 dibuka hingga 31 Agustus 2026.</p>
+    </div>
+  </section>
+
+  <!-- ============ PROSEDUR ============ -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Prosedur</p>
+        <h2>Empat langkah menuju Universitas Handayani</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num"></div>
+          <div>
+            <h3 style="font-size:1.05rem">Isi Formulir Pendaftaran Online</h3>
+            <p>Lengkapi formulir pada halaman ini dengan data diri dan pilihan program studi.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num"></div>
+          <div>
+            <h3 style="font-size:1.05rem">Unggah Berkas Persyaratan</h3>
+            <p>Siapkan salinan ijazah/SKL, rapor, dan pas foto sesuai ketentuan yang akan dikirim melalui email.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num"></div>
+          <div>
+            <h3 style="font-size:1.05rem">Ikuti Tes Seleksi</h3>
+            <p>Peserta mengikuti tes potensi akademik dan wawancara sesuai jadwal yang diinformasikan panitia.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num"></div>
+          <div>
+            <h3 style="font-size:1.05rem">Pengumuman &amp; Daftar Ulang</h3>
+            <p>Peserta yang dinyatakan lulus melakukan daftar ulang dan pembayaran biaya pendidikan tahap awal.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FORM PENDAFTARAN ============ -->
+  <section class="band-paper">
+    <div class="container" style="max-width:760px">
+      <div class="section-head">
+        <p class="eyebrow">Formulir</p>
+        <h2>Formulir Pendaftaran Online</h2>
+        <p>Pastikan seluruh data diisi dengan benar sebelum mengirimkan formulir.</p>
+      </div>
+
+      <form class="site-form" id="admission-form" novalidate>
+        <div class="form-grid">
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="a-name">Nama Lengkap</label>
+              <input type="text" id="a-name" name="name" required placeholder="Sesuai ijazah">
+              <p class="error">Nama wajib diisi.</p>
+            </div>
+            <div class="field">
+              <label for="a-nik">NIK / Nomor Induk</label>
+              <input type="text" id="a-nik" name="nik" required placeholder="16 digit NIK">
+              <p class="error">Nomor induk wajib diisi.</p>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="a-email">Email</label>
+              <input type="email" id="a-email" name="email" required placeholder="nama@email.com">
+              <p class="error">Masukkan alamat email yang valid.</p>
+            </div>
+            <div class="field">
+              <label for="a-phone">Nomor WhatsApp</label>
+              <input type="tel" id="a-phone" name="phone" required placeholder="0812xxxxxxx">
+              <p class="error">Masukkan nomor telepon yang valid.</p>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="a-school">Asal Sekolah</label>
+              <input type="text" id="a-school" name="school" required placeholder="Nama SMA/SMK/sederajat">
+              <p class="error">Asal sekolah wajib diisi.</p>
+            </div>
+            <div class="field">
+              <label for="a-year">Tahun Lulus</label>
+              <input type="text" id="a-year" name="year" required placeholder="Contoh: 2026">
+              <p class="error">Tahun lulus wajib diisi.</p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="a-program">Program Studi Pilihan</label>
+            <select id="a-program" name="program" required>
+              <option value="">Pilih program studi</option>
+              <option>Teknik Informatika</option>
+              <option>Sistem Informasi</option>
+              <option>Manajemen</option>
+              <option>Akuntansi</option>
+              <option>Ilmu Hukum</option>
+              <option>Psikologi</option>
+            </select>
+            <p class="error">Silakan pilih program studi.</p>
+          </div>
+
+          <div class="field">
+            <label for="a-notes">Catatan Tambahan (opsional)</label>
+            <textarea id="a-notes" name="notes" rows="4" placeholder="Informasi tambahan yang perlu kami ketahui"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gold" style="width:fit-content">Kirim Formulir Pendaftaran</button>
+          <p class="form-success">Pendaftaran Anda berhasil terkirim! Tim admisi akan menghubungi Anda melalui email/WhatsApp dalam 2×24 jam.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px">
+          <div class="seal" style="border-color:var(--gold-light)"><span style="color:var(--gold-light)">UH</span></div>
+          <div class="brand-text"><span class="name" style="color:#fff">Universitas Handayani</span></div>
+        </div>
+        <p style="color:rgba(255,255,255,.6); max-width:32ch">Jl. Pendidikan Raya No. 12, Tangerang, Banten 15111, Indonesia.</p>
+      </div>
+      <div>
+        <h4>Jelajah</h4>
+        <a href="about.html">Tentang Kampus</a>
+        <a href="programs.html">Program Studi</a>
+        <a href="news.html">Berita &amp; Acara</a>
+        <a href="gallery.html">Galeri</a>
+      </div>
+      <div>
+        <h4>Layanan</h4>
+        <a href="admission.html">Pendaftaran</a>
+        <a href="contact.html">Kontak</a>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <a href="mailto:info@handayani.ac.id">info@handayani.ac.id</a>
+        <a href="tel:+622112345678">(021) 1234 5678</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span class="current-year">2026</span> Universitas Handayani. Hak cipta dilindungi.</span>
+      <span>Proyek Akhir MK Pemrograman Web &middot; TA 2025/2026 Genap</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak — Universitas Handayani</title>
+<meta name="description" content="Hubungi Universitas Handayani melalui formulir kontak atau informasi kontak resmi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Lompat ke konten utama</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <div class="seal"><span>UH</span></div>
+      <div class="brand-text">
+        <span class="name">Universitas Handayani</span>
+        <span class="sub">Ilmu &middot; Karya &middot; Pengabdian</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false"><span></span></button>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="programs.html">Program Studi</a></li>
+        <li><a href="news.html">Berita &amp; Acara</a></li>
+        <li><a href="gallery.html">Galeri</a></li>
+        <li><a href="admission.html">Pendaftaran</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Beranda</a> / Kontak</p>
+      <h1>Hubungi Kami</h1>
+      <p style="color:rgba(255,255,255,.72); max-width:56ch; margin-top:10px">Punya pertanyaan seputar akademik atau kampus? Kirimkan pesan Anda melalui formulir di bawah ini.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="grid grid-2" style="align-items:start; gap:56px">
+
+        <!-- FORM -->
+        <div>
+          <h2 class="mt-0" style="font-size:1.3rem">Formulir Kontak</h2>
+          <form class="site-form" id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="c-name">Nama Lengkap</label>
+                <input type="text" id="c-name" name="name" required placeholder="Nama Anda">
+                <p class="error">Nama wajib diisi.</p>
+              </div>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="c-email">Email</label>
+                  <input type="email" id="c-email" name="email" required placeholder="nama@email.com">
+                  <p class="error">Masukkan alamat email yang valid.</p>
+                </div>
+                <div class="field">
+                  <label for="c-phone">Nomor Telepon</label>
+                  <input type="tel" id="c-phone" name="phone" required placeholder="0812xxxxxxx">
+                  <p class="error">Masukkan nomor telepon yang valid.</p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="c-subject">Subjek</label>
+                <select id="c-subject" name="subject" required>
+                  <option value="">Pilih subjek</option>
+                  <option>Informasi Akademik</option>
+                  <option>Informasi Pendaftaran</option>
+                  <option>Kerja Sama</option>
+                  <option>Lainnya</option>
+                </select>
+                <p class="error">Silakan pilih subjek pesan.</p>
+              </div>
+              <div class="field">
+                <label for="c-message">Pesan</label>
+                <textarea id="c-message" name="message" rows="5" required placeholder="Tuliskan pesan Anda di sini..."></textarea>
+                <p class="error">Pesan tidak boleh kosong.</p>
+              </div>
+              <button type="submit" class="btn btn-maroon" style="width:fit-content">Kirim Pesan</button>
+              <p class="form-success">Terima kasih! Pesan Anda telah terkirim, tim kami akan segera merespons.</p>
+            </div>
+          </form>
+        </div>
+
+        <!-- INFO -->
+        <div>
+          <h2 class="mt-0" style="font-size:1.3rem">Informasi Kontak</h2>
+          <ul class="info-list">
+            <li><span class="ic">01</span><div><strong>Alamat</strong><br><span style="color:var(--slate)">Jl. Pendidikan Raya No. 12, Tangerang, Banten 15111</span></div></li>
+            <li><span class="ic">02</span><div><strong>Telepon</strong><br><span style="color:var(--slate)">(021) 1234 5678</span></div></li>
+            <li><span class="ic">03</span><div><strong>Email</strong><br><span style="color:var(--slate)">info@handayani.ac.id</span></div></li>
+            <li><span class="ic">04</span><div><strong>Jam Layanan</strong><br><span style="color:var(--slate)">Senin – Jumat, 08.00 – 16.00 WIB</span></div></li>
+          </ul>
+
+          <div style="margin-top:30px; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden">
+            <div style="aspect-ratio:16/9; background:var(--ink); display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,.6); font-size:.85rem; text-align:center; padding:20px">
+              Peta lokasi kampus<br>(tempelkan embed Google Maps di sini)
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px">
+          <div class="seal" style="border-color:var(--gold-light)"><span style="color:var(--gold-light)">UH</span></div>
+          <div class="brand-text"><span class="name" style="color:#fff">Universitas Handayani</span></div>
+        </div>
+        <p style="color:rgba(255,255,255,.6); max-width:32ch">Jl. Pendidikan Raya No. 12, Tangerang, Banten 15111, Indonesia.</p>
+      </div>
+      <div>
+        <h4>Jelajah</h4>
+        <a href="about.html">Tentang Kampus</a>
+        <a href="programs.html">Program Studi</a>
+        <a href="news.html">Berita &amp; Acara</a>
+        <a href="gallery.html">Galeri</a>
+      </div>
+      <div>
+        <h4>Layanan</h4>
+        <a href="admission.html">Pendaftaran</a>
+        <a href="contact.html">Kontak</a>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <a href="mailto:info@handayani.ac.id">info@handayani.ac.id</a>
+        <a href="tel:+622112345678">(021) 1234 5678</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span class="current-year">2026</span> Universitas Handayani. Hak cipta dilindungi.</span>
+      <span>Proyek Akhir MK Pemrograman Web &middot; TA 2025/2026 Genap</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
